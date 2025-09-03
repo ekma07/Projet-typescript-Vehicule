@@ -1,4 +1,4 @@
-// 1) Interface Vehicle
+
 interface Vehicle {
   make: string;
   model: string;
@@ -6,7 +6,6 @@ interface Vehicle {
   start(): void;
 }
 
-// 2) Classe Car qui implémente Vehicle
 class Car implements Vehicle {
   make: string;
   model: string;
@@ -23,8 +22,8 @@ class Car implements Vehicle {
   }
 }
 
-// 3) Créer une instance
+
 const myCar = new Car("Toyota", "Corolla", 2022);
 
-// 4) Appeler start()
+
 myCar.start();
